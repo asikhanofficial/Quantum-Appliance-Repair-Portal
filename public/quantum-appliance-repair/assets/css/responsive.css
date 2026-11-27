@@ -1,0 +1,147 @@
+/* Quantum Appliance Repair — Responsive Breakpoints */
+
+@media (max-width: 1120px) {
+  .primary-nav {
+    gap: 14px;
+  }
+
+  .nav-list {
+    gap: 14px;
+  }
+
+  .header-phone {
+    display: none;
+  }
+
+  .grid-4,
+  .process-grid,
+  .areas-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 920px) {
+  .primary-nav,
+  .header-actions {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .service-hero-grid,
+  .split-layout,
+  .content-with-sidebar,
+  .case-log-card {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .hero-strip-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-strip-item:nth-child(odd) {
+    padding-left: 0;
+  }
+
+  .hero-strip-item:nth-child(even) {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .hero-strip-item:nth-child(1),
+  .hero-strip-item:nth-child(2) {
+    border-bottom: 1px solid var(--color-border-dark);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section-header--split {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cta-band-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sidebar-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .section {
+    padding: 52px 0;
+  }
+
+  .hero {
+    padding-top: 36px;
+  }
+
+  .hero-media {
+    min-height: 240px;
+  }
+
+  .hero-strip-grid,
+  .grid-3,
+  .grid-4,
+  .grid-2,
+  .process-grid,
+  .issue-grid,
+  .areas-grid,
+  .form-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-strip-item {
+    padding: 16px 0;
+    border-right: none;
+    border-bottom: 1px solid var(--color-border-dark);
+  }
+
+  .hero-strip-item:last-child {
+    border-bottom: none;
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mobile-submenu.is-open {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card {
+    padding: 22px 18px;
+  }
+
+  .hero-actions .btn,
+  .cta-band-actions .btn {
+    width: 100%;
+  }
+}

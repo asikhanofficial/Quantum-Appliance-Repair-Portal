@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 44" width="280" height="44" role="img" aria-label="Quantum Appliance Repair">
+  <rect x="2" y="4" width="36" height="36" rx="6" fill="#C62828"/>
+  <circle cx="19.5" cy="21.5" r="9.5" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+  <path d="M23 25 L31 33" stroke="#151515" stroke-width="3.5" stroke-linecap="square"/>
+  <rect x="17" y="19" width="5" height="5" rx="1" fill="#FFFFFF"/>
+  <text x="48" y="21" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="-0.3" fill="#FFFFFF">QUANTUM</text>
+  <text x="48" y="35" font-family="DM Sans, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#EF4444">APPLIANCE REPAIR</text>
+</svg>

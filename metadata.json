@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Appliance Repair",
+  "description": "Complete static HTML website and downloadable ZIP package for Quantum Appliance Repair in Los Angeles, CA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
